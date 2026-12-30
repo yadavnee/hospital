@@ -69,16 +69,16 @@ export default function About() {
 
               <div className="mt-4 grid sm:grid-cols-2 gap-3">
                 <div className="bg-slate-50 dark:bg-slate-900/50 rounded-xl p-3">
-                  <p className="text-[10px] font-semibold text-slate-400 uppercase tracking-wider mb-1">Course</p>
-                  <p className="text-sm font-medium text-slate-800 dark:text-white">B.Sc. Computer Science</p>
+                  <p className="text-[10px] font-semibold text-slate-400 uppercase tracking-wider mb-1">Course &amp; College</p>
+                  <p className="text-sm font-medium text-slate-800 dark:text-white">B.Sc. Computer Science · TCSC Mumbai</p>
                 </div>
                 <div className="bg-slate-50 dark:bg-slate-900/50 rounded-xl p-3">
-                  <p className="text-[10px] font-semibold text-slate-400 uppercase tracking-wider mb-1">Project Type</p>
-                  <p className="text-sm font-medium text-slate-800 dark:text-white">College Final Project</p>
+                  <p className="text-[10px] font-semibold text-slate-400 uppercase tracking-wider mb-1">Contact Phone</p>
+                  <p className="text-sm font-medium text-slate-800 dark:text-white">+91 84460 64681</p>
                 </div>
                 <div className="bg-slate-50 dark:bg-slate-900/50 rounded-xl p-3">
-                  <p className="text-[10px] font-semibold text-slate-400 uppercase tracking-wider mb-1">Year</p>
-                  <p className="text-sm font-medium text-slate-800 dark:text-white">2024–2026</p>
+                  <p className="text-[10px] font-semibold text-slate-400 uppercase tracking-wider mb-1">Year &amp; Email</p>
+                  <p className="text-sm font-medium text-slate-800 dark:text-white">2024–2027 · neerajjyadavv11@gmail.com</p>
                 </div>
                 <div className="bg-slate-50 dark:bg-slate-900/50 rounded-xl p-3">
                   <p className="text-[10px] font-semibold text-slate-400 uppercase tracking-wider mb-1">Status</p>
