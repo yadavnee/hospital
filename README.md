@@ -3,7 +3,8 @@
 A professional frontend for a Hospital & Clinic Management System built with React + Vite + Tailwind CSS.
 
 ## 👨‍💻 Developer
-**Neeraj Yadav** — B.Tech Computer Science Project
+**Neeraj Yadav** — B.Sc. Computer Science Project, Thakur College of Science & Commerce, Mumbai  
+[GitHub](https://github.com/yadavnee) · [LinkedIn](https://www.linkedin.com/in/neeraj-yadav-a53a84458/) · [neerajjyadavv11@gmail.com](mailto:neerajjyadavv11@gmail.com)
 
 ---
 
